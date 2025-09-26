@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+python-multipart
+firebase-admin
+pytesseract
+pdf2image
+Pillow
+requests
